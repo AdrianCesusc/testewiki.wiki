@@ -19,6 +19,8 @@ Esta seção apresenta o Business Model Canvas, mais conhecido como Canvas, uma 
 1. Proposta de valor: O que sua empresa vai oferecer para o mercado que realmente terá valor para os clientes.
 2. Segmento de clientes: Quais segmentos de clientes serão foco da sua empresa.
 
+![canvas](https://github.com/AdrianCesusc/testewiki/blob/main/algo.jpg)
+
 
 
 

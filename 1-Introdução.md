@@ -2,7 +2,7 @@ Esta seção tem por objetivo documentar o projeto referente ao trabalho de conc
 
 ## 1.1 MOTIVAÇÃO
 Esta seção descreve a situação atual do negócio a ser explorado pelo projeto e o impacto que a nova solução irá prover.
-<Nesta seção são descritos, em linhas gerais, o cenário atual do negócio a ser impactado pela aplicação e a abordagem do projeto para este cenário, de modo a comunicar seu propósito e importância a todas as pessoas envolvidas. Deve ficar claro o motivo para que os clientes e usuários finais precisam da solução. O objetivo é motivar não apenas esses clientes/usuários como também a própria equipe de desenvolvimento. Deve-se utilizar o tempo presente para falar do problema atual e tempo futuro para falar da situação do negócio quando a nova solução for implantada. Recomenda-se utilizar uma tabela, como a descrita abaixo, para cada problema identificado.>
+Nesta seção são descritos, em linhas gerais, o cenário atual do negócio a ser impactado pela aplicação e a abordagem do projeto para este cenário, de modo a comunicar seu propósito e importância a todas as pessoas envolvidas. Deve ficar claro o motivo para que os clientes e usuários finais precisam da solução. O objetivo é motivar não apenas esses clientes/usuários como também a própria equipe de desenvolvimento. Deve-se utilizar o tempo presente para falar do problema atual e tempo futuro para falar da situação do negócio quando a nova solução for implantada. Recomenda-se utilizar uma tabela, como a descrita abaixo, para cada problema identificado.
 
 
 | O problema é... | Descreva brevemente o problema identificado e as expectativas do cliente/usuário para sua solução. |
@@ -19,7 +19,13 @@ Esta seção apresenta o Business Model Canvas, mais conhecido como Canvas, uma 
 1. Proposta de valor: O que sua empresa vai oferecer para o mercado que realmente terá valor para os clientes.
 2. Segmento de clientes: Quais segmentos de clientes serão foco da sua empresa.
 
+
 ![canvas](https://github.com/AdrianCesusc/testewiki/blob/main/algo.jpg)
+
+
+ ~~teste~~
+
+
 
 
 
